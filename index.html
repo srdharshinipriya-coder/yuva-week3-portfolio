@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dharshinipriya | Portfolio (Week 3 JS)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <h1>Dharshinipriya</h1>
+      <button id="theme-toggle" class="btn-secondary" type="button">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="hero-content">
+        <img src="portfolio3.jpeg.jpeg" alt="Dharshinipriya" class="profile-img" />
+        <div>
+          <h2>Web Developer & AI/DS Student</h2>
+          <p>
+            Welcome to my interactive portfolio project built with HTML, CSS, and JavaScript
+            as part of the Week 3 assignment. Scroll down to explore my projects and try out
+            the validated contact form.
+          </p>
+        </div>
+      </div>
+
+    <section class="card">
+      <h2>About Me</h2>
+      <p>
+        I am pursuing a B.Tech in Artificial Intelligence and Data Science and building
+        strong full-stack web development fundamentals using HTML, CSS, JavaScript, SQL,
+        and Python.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-item">
+          <img src="image3.jpeg.jpeg" alt="Live Weather Dashboard screenshot" class="project-img" />
+          <h3>Live Weather Dashboard</h3>
+          <p>Fetches real-time weather and a 5-day forecast using the Open-Meteo API with full error handling.</p>
+        </article>
+        <article class="project-item">
+          <img src="image2.jpeg.jpeg" alt="Interactive Portfolio screenshot" class="project-img" />
+          <h3>Interactive Portfolio</h3>
+          <p>Responsive portfolio featuring Dark/Light mode, form validation, and smooth Back to Top navigation.</p>
+        </article>
+        <article class="project-item">
+          <img src="image1.jpeg.jpeg" alt="Smart City Traffic Estimation screenshot" class="project-img" />
+          <h3>Smart City Traffic Estimation</h3>
+          <p>Mini-project using CNN layers and a Flask backend to classify road traffic density.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="card" id="contact">
+      <h2>Contact Me</h2>
+      <form id="contact-form" novalidate>
+        <label for="name-input">Name</label>
+        <input id="name-input" type="text" placeholder="Enter your name" />
+
+        <label for="email-input">Email</label>
+        <input id="email-input" type="email" placeholder="Enter your email (e.g., name@example.com)" />
+
+        <label for="message-input">Message</label>
+        <textarea id="message-input" rows="4" placeholder="Write your message..."></textarea>
+
+        <p id="form-error" class="form-feedback" role="alert"></p>
+
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <button id="back-to-top" type="button" aria-label="Back to top">↑ Top</button>
+
+  <footer class="footer">
+    <p>© 2026 Dharshinipriya • Week 3 JavaScript Assignment</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
